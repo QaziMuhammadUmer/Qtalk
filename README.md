@@ -49,19 +49,20 @@ Python 3.8 or higher
 Git
 
 **Clone Repository**
+
 git clone https://github.com/QaziMuhammadUmer/Qtalk.git
+
 cd qtalk
 
-**Install Dependencies
-**pip install -r requirements.txt
+**Install Dependencies**
+pip install -r requirements.txt
 
 
-**Optional (for SFTP support):
-**
+**Optional (for SFTP support):**
 pip install paramiko
 
-**Running the Application
-**Step 1: Start the Server (Kali Linux Only)
+**Running the Application**
+Step 1: Start the Server (Kali Linux Only)
 python3 server.py
 
 
@@ -72,10 +73,10 @@ Server started on 0.0.0.0:5000
 Waiting for clients to connect...
 
 
-**Note: The server is optimized and tested on Kali Linux.
-**
-**Step 2: Start Client (Windows or Kali)
-**python3 client.py
+**Note: The server is optimized and tested on Kali Linux.**
+**Step 2: Start Client (Windows or Kali)**
+
+python3 client.py
 
 **Step 3: Connect
 **
@@ -83,20 +84,17 @@ Enter server IP address
 
 Port: 5000
 
-**Choose a username
-**
+**Choose a username**
 Click Connect
 
 :)
 
-**Network Requirements
-**
+**Network Requirements**
 All devices must be on the same Local Area Network (LAN)
 
 Internet-based communication is not supported
 
-**To find server IP on Kali:
-**
+**To find server IP on Kali:**
 ip addr
 or
 ifconfig
@@ -112,8 +110,7 @@ qtalk/
 ├── qtalk_logo.png     # Application logo
 └── README.md
 
-**Security Design
-**
+**Security Design**
 Custom QMU1A encryption
 
 Per-message random salt
@@ -124,8 +121,7 @@ Encrypted communication channel
 
 Important: This encryption is not industry-audited and is intended for learning purposes only.
 
-**Implemented Data Structures
-**
+**Implemented Data Structures**
 Singly and doubly linked lists
 
 Circular linked list
@@ -142,8 +138,7 @@ Sorting algorithms include merge sort, quick sort, heap sort, bubble sort, selec
 
 :)
 
-**Limitations
-**
+**Limitations**
 Works only on a single LAN
 
 No internet or public IP support
@@ -154,8 +149,7 @@ No message persistence after server restart
 
 Not suitable for real-world secure communication
 
-**Developer
-**
+**Developer**
 Qazi Muhammad Umer
 Email: qazi.m.66666@gmail.com
 
